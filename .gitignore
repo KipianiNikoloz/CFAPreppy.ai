@@ -1,0 +1,14 @@
+.next/
+node_modules/
+.playwright-mcp/
+.next-dev.*
+coverage/
+dist/
+*.tsbuildinfo
+.env
+.env*.local
+!.env.example
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
