@@ -1,0 +1,26 @@
+# Glossary
+
+- CFA: Chartered Financial Analyst program/exam context.
+- CFA Preppy: This app and product brand.
+- Level I: First CFA exam level and v1 product scope.
+- Topic: CFA curriculum topic area.
+- Learning module: Curriculum unit under a topic.
+- LOS: Learning outcome statement.
+- Blueprint: Versioned exam structure and topic weighting data.
+- Study guide: Structured MDX curriculum content rendered to web and PDF.
+- Guide release: Approved version of the study guide with generated artifacts.
+- Question bank: Reviewed inventory of questions, answers, explanations, tags, and source metadata.
+- Provenance: Source, license, import, hash, and review metadata attached to content.
+- Importer: Approved-source ingestion pipeline for content/question candidates.
+- Scraper: Fetching component of the importer; it must use allowlisted sources.
+- Practice set: Deterministically sampled question set for focused practice.
+- Mock exam: Strict Level I simulation with two timed sessions.
+- Attempt: User interaction with a practice set, question, or exam.
+- Response: User answer, confidence, timing, and state for a question.
+- Mastery: Topic/LOS readiness estimate derived from attempts and telemetry.
+- Review queue: Prioritized list of items the learner should revisit.
+- Vercel: Deployment target for the Next.js app.
+- Supabase: Auth, Postgres, Storage, RLS, and job orchestration backbone.
+- RLS: Row Level Security.
+- shadcn/ui: Source-code component system for the UI.
+- Design deck: `static/CFA_Preppy_Full_UI_Design_Deck_Contact_Sheets.pdf`.
