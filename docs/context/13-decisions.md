@@ -84,6 +84,16 @@ Record accepted project decisions here. New decisions should be added with date,
 - Status: Accepted.
 - Rationale: Practice and mock workflows need enough reviewed inventory to exercise deterministic generation without importing unapproved third-party content. The seed bank is marked as owned provenance and can be replaced or expanded by approved editorial workflows.
 
+### 2026-05-03: Use constrained MDX guide source before full MDX/PDF hardening
+
+- Status: Accepted.
+- Rationale: The guide needs source-controlled, reviewable Level I coverage now. A constrained MDX parser supports semantic web rendering and coverage validation without blocking on a full MDX compiler or PDF worker.
+
+### 2026-05-03: Published guide releases exclude private study imports
+
+- Status: Accepted.
+- Rationale: Personal study notes can support private use, but current guide releases and PDF artifacts should be built from source-controlled chapters with explicit curriculum coverage and reviewability.
+
 ## Superseded Decisions
 
 None yet.

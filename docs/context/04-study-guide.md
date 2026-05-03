@@ -16,6 +16,8 @@ Chapters should encode:
 - Key takeaways.
 - Linked practice references.
 
+The implemented guide source now lives under `src/content/study-guide/level-i/` as constrained MDX files. `src/lib/study-guide/chapters.ts` parses frontmatter and semantic block directives into the app reader model.
+
 ## Rendering Model
 
 The web reader renders MDX as interactive app content. The PDF renderer builds a versioned release artifact from approved MDX. The target deliverable is a professional approximately 300-page study guide.
@@ -43,11 +45,13 @@ The reading experience follows the design deck:
 
 Guide rendering must preserve formulas, tables, headings, references, and page structure. PDF generation must be validated before a release is published.
 
+Guide validation must also prove that every current Level I topic and app-modeled LOS is covered by at least one source-controlled chapter. Private or personal study notes are not part of published guide release content unless they are explicitly approved for reuse.
+
 ## Implemented Baseline
 
-The runnable app includes typed seed guide chapters in `src/lib/study-guide/chapters.ts` and learner routes at:
+The runnable app includes a first-pass MDX-backed Level I guide corpus covering all current app-modeled topics and LOS. Learner routes are:
 
 - `/app/study`
 - `/app/study/[slug]`
 
-The reader renders paragraphs, formula blocks, callouts, worked examples, progress, LOS references, and related practice links. Full MDX compilation and PDF rendering remain future hardening work backed by the `guide_releases` table and job contract.
+The reader renders paragraphs, headings, formula blocks, common traps, worked examples, key takeaways, LOS references, and related practice links. Full MDX compilation and PDF rendering remain future hardening work backed by the `guide_releases` table and job contract.

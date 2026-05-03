@@ -14,6 +14,7 @@ Initial foundation coverage includes environment validation and class compositio
 Current implementation coverage also validates:
 
 - Level I domain seed completeness.
+- MDX-backed study guide loading and complete current-topic/LOS coverage.
 - Reviewed/provenance-backed question inventory.
 - Deterministic practice sampling.
 - Strict mock exam 180/90/135 split.
@@ -72,6 +73,7 @@ Validate:
 - Asset paths.
 - Release metadata.
 - Storage access.
+- Curriculum topic and LOS coverage before a guide release becomes current.
 
 ## Visual QA
 
